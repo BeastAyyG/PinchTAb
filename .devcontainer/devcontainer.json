@@ -1,0 +1,23 @@
+{
+    "name": "PinchTab Codespace",
+    "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+    "features": {
+        "ghcr.io/devcontainers/features/node:1": {}
+    },
+    "forwardPorts": [9867],
+    "portsAttributes": {
+        "9867": {
+            "label": "PinchTab API",
+            "onAutoForward": "notify"
+        }
+    },
+    "postCreateCommand": "bash .devcontainer/setup.sh",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "golang.Go",
+                "esbenp.prettier-vscode"
+            ]
+        }
+    }
+}
